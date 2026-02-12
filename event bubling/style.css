@@ -1,0 +1,37 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.grandparent{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 300px;
+    width:300px;
+    border: 2px solid black;
+    position: relative;
+    top: 15rem;
+    left:45rem;
+   
+}
+
+.grandparent .parent{
+    height: 200px;
+    width: 200px;
+    border: 2px solid black;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.grandparent .parent .child{
+    height:100px;
+    width:100px;
+    border:2px solid black;
+}
+
+

@@ -1,0 +1,16 @@
+
+*{
+    box-sizing: border-box;
+}
+
+
+div{
+    height: 50vh;
+    width: 20%;
+    background-color: green;
+    position:relative;
+    top: 300px;
+    left: 500px;
+    text-align: center;
+    padding:10% 0 0 0;
+}

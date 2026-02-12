@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 200vh;
+}
+
+
+.main{
+    height: 100vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.main div{
+    height: 200px;
+    width: 20%;
+    border: 1px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* .container1{
+    background-color: red;
+} */
+
+.vanish{
+    visibility:hidden;
+}
+
+.appear{
+    visibility: visible;
+}
+.container2{
+    background-color: blue;
+}
+
+.container3{
+    position: sticky;
+    top: 0;
+    visibility: hidden;
+    z-index: 1;
+    background-color: aqua;
+}

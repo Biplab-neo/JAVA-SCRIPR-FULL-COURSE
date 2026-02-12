@@ -1,0 +1,40 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    height: 300vh;
+    width: 100%;
+    background: rgb(135, 186, 33);
+}
+
+.navbar{
+
+    height: 80px;
+    width: 100%;
+    border: 1px solid black;
+    background:rgb(29, 29, 69);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    color: whitesmoke;
+    position: fixed;
+    
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+
+.navbar ul{
+
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    list-style-type: none;
+
+}
+

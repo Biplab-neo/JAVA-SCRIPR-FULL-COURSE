@@ -1,0 +1,45 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    height: 300vh;
+    width: 100%;
+}
+
+.container{
+    height: 20vh;
+    width: 100vw;
+    background-color: skyblue ;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.container div{
+    height: 9.5rem;
+    width: 9.5rem;
+    border:1px solid black;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: white;
+    
+}
+
+.container div button{
+    height: 50px;
+    width: 60px;
+    font-family: sans-serif;
+    font-size: large;
+    font-weight: 200;
+
+}
+
+.display{
+    display:none;
+}

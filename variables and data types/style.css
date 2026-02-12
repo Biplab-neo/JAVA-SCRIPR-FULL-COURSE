@@ -1,0 +1,36 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.heading{
+    height: 50px;
+    width: 100%;
+    text-align:center;
+}
+
+
+.box{
+    display: flex;
+}
+
+
+.container1{
+    height: 100px;
+    width: 25%;
+    border: 1px solid black;
+}
+.container2{
+    height: 100px;
+    width: 25%;
+    border: 1px solid black;
+}
+.container3{
+    height: 100px;
+    width: 25%;
+    border: 1px solid black;
+}
+
+
+
